@@ -1,0 +1,30 @@
+﻿# package managers / logs
+node_modules/
+**/node_modules/
+pnpm-lock.yaml
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js
+.next/
+out/
+
+# Expo / mobile (if added later)
+expo/
+android/
+ios/
+
+# dist builds
+dist/
+packages/**/dist/
+
+# env & secrets
+.env
+.env.*
+apps/**/.env.local
+
+# editor/OS
+.vscode/
+.DS_Store
+Thumbs.db
